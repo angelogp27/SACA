@@ -2,6 +2,19 @@
 
 8 integrantes, unos 3 minutos cada uno (~25 min en total).
 
+## Resumen
+
+| # | Tema | Diapositivas | En el programa |
+|---|---|---|---|
+| 1 | Introducción y clúster | Problema y datos · Arquitectura · Tecnologías | Iniciar o unirse al clúster, `saca-top` |
+| 2 | Limpieza | Flujo (qué es paralelo) · Pthreads vs. Go | Pantalla de Limpieza, núcleos en `saca-top` |
+| 3 | Entrenamiento: reparto | Red neuronal y épocas · Dinámico, capacidad e iguales | Nuevo → Entrenamiento |
+| 4 | Entrenamiento: comunicación | Árbol, anillo, maestro y MPI · OpenMP vs. Go · Speedup y eficiencia | Resultados del entrenamiento |
+| 5 | Predicción distribuida | Entrenar vs. predecir · TCP vs. MPI Gatherv · La red como cuello de botella | Nuevo → Predicción (OpenMP vs. Go) |
+| 6 | CUDA: teoría | CPU y GPU cooperando · Reparto y respaldo | — |
+| 7 | CUDA: demostración | Con y sin CUDA | Cooperar con CUDA, GPU en `saca-top` |
+| 8 | Resultados finales | Mapa y alerta · Amdahl y Karp-Flatt · Conclusiones | Mapa 3D y últimos procesos |
+
 ## Reglas
 
 - **Máximo 3 diapositivas por integrante.** Lo demás se muestra en el programa.
